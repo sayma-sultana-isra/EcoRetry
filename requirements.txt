@@ -1,0 +1,12 @@
+# Principal third-party packages imported by the EcoRetry notebooks.
+# Install a PyTorch build compatible with your CUDA environment.
+torch
+transformers
+pynvml
+sentence-transformers
+datasets
+faiss-cpu
+rank-bm25
+numpy
+matplotlib
+ipython
